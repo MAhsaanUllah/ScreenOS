@@ -9,21 +9,14 @@ Open-source, self-hostable AI resume screening workspace for evidence-backed, hu
   <a href="https://github.com/MAhsaanUllah/ScreenOS/actions"><img src="https://img.shields.io/badge/Tests-172%20passing-brightgreen?style=flat-square" alt="Tests 172 passing"></a>
   <a href="https://github.com/MAhsaanUllah/ScreenOS/blob/main/Dockerfile"><img src="https://img.shields.io/badge/Docker-ready-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"></a>
   <a href="https://github.com/MAhsaanUllah/ScreenOS#quick-start"><img src="https://img.shields.io/badge/Self--Hosted-yes-informational?style=flat-square" alt="Self-Hosted"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="MIT License"></a>
 </p>
 
-### 2-minute demo
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://youtu.be/7UX9VHtbw4k"><img src="https://img.youtube.com/vi/7UX9VHtbw4k/maxresdefault.jpg" alt="ScreenOS 2-minute demo" width="100%"></a>
-      <br><sub>▶ 2-minute demo (YouTube)</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/screenos-injection.gif" alt="Hidden prompt injection stripped and flagged" width="100%">
-      <br><sub>Hidden prompt injection: stripped and flagged</sub>
-    </td>
-  </tr>
-</table>
+### Demo
+<p align="center">
+  <img src="docs/screenos-injection.gif" alt="Hidden prompt injection stripped and flagged" width="100%">
+  <br><sub>Hidden prompt injection: stripped and flagged</sub>
+</p>
 
 <p align="center">
   <img src="screenshots/screenos-cover.png"
@@ -231,3 +224,7 @@ SCREENOS/
 
 **Muhammad Ahsaan Ullah** — Creator & Maintainer  
 🔗 [GitHub](https://github.com/MAhsaanUllah) · [Email](mailto:dev.ahsaan@gmail.com)
+
+## License
+
+MIT. See [LICENSE](LICENSE).
